@@ -15,4 +15,12 @@ export const MEMORIES = [
     photos: ["/photos/vung-tau-1547.jpg", "/photos/vung-tau-1557.jpg"],
     title: "Chiều ở Vũng Tàu", place: "Vũng Tàu",
     note: "Quán cà phê sát biển, nhìn ra con tàu nhỏ ở chân trời khi trời ngả chiều." },
+
+  { id: "2026-12-13-cityland", date: "2026-12-13", seed: 43,
+    photos: [
+      "/photos/cityland-1792.jpg", "/photos/cityland-1787.jpg", "/photos/cityland-1788.jpg",
+      "/photos/cityland-1789.jpg", "/photos/cityland-1791.jpg", "/photos/cityland-1793.jpg",
+      "/photos/cityland-1796.jpg",
+    ],
+    title: "Một ngày ở CityLand", place: "CityLand", note: "" },
 ]
